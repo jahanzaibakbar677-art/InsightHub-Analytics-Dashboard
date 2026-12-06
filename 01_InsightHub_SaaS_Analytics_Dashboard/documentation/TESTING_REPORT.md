@@ -17,6 +17,8 @@ The project was written in a sandbox where **package installation was disabled**
 | 4 | Tailwind CSS v4 stylesheet compiles; theme tokens and non-trivial variants generate (`in-data-[density=compact]:`, `has-data-[slot=…]:`, opacity modifiers, `dark:`) | Tailwind 4 compiler over every class in `src/` | ✅ Pass (57 KB CSS) |
 | 5 | Business logic and validation | 25 Node.js assertions against the same functions the API routes use | ✅ 25/25 pass |
 
+**Update (December 2026):** the shared utilities (`math`, `collection`, `csv`, `date`, `format`) now have a committed suite of 21 tests in `tests/utils.test.ts`. Run it with `npm test` (Node 22.6 or newer, no extra packages). All 21 pass, and the test file type-checks under `strict`. The API-route checks above are still not committed as tests.
+
 Logic checks (#5) covered:
 
 - Customers: default sort and paging (420 rows, 42 pages), status + plan filters, lifetime-value sort order, case-insensitive search, empty results, page clamping, invalid params rejected (→ HTTP 400).

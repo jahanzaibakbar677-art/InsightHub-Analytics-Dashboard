@@ -89,6 +89,7 @@ Open <http://localhost:3000>.
 | `npm start` | Serve the production build (run `npm run build` first) |
 | `npm run lint` | Run ESLint (Next.js core-web-vitals + TypeScript rules) |
 | `npm run typecheck` | Run the TypeScript compiler without emitting files |
+| `npm test` | Run the utility unit tests (Node's built-in test runner; needs Node 22.6 or newer) |
 | `npm run verify` | Type-check, lint and build in one go |
 
 ## Folder structure
